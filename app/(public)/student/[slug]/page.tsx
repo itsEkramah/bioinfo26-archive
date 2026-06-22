@@ -270,7 +270,7 @@ export default function StudentProfile({ params }: { params: { slug: string } })
                   fill
                   sizes="(max-width: 768px) 100vw, 400px"
                   priority
-                  className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
+                  className="w-full h-full object-cover object-top grayscale hover:grayscale-0 transition-all duration-700"
                   onError={() => {
                     setProfileImgSrc('https://res.cloudinary.com/bioinfo26/image/upload/v1/placeholders/avatar.jpg')
                   }}
@@ -384,7 +384,7 @@ export default function StudentProfile({ params }: { params: { slug: string } })
                   alt="Then (2022)"
                   fill
                   sizes="(max-width: 768px) 100vw, 800px"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover object-top"
                   onError={() => {
                     setFirstYearImgSrc('https://res.cloudinary.com/bioinfo26/image/upload/v1/placeholders/avatar.jpg')
                   }}
@@ -401,7 +401,7 @@ export default function StudentProfile({ params }: { params: { slug: string } })
                   alt="Now (2026)"
                   fill
                   sizes="(max-width: 768px) 100vw, 800px"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover object-top"
                   onError={() => {
                     setProfileImgSrc('https://res.cloudinary.com/bioinfo26/image/upload/v1/placeholders/avatar.jpg')
                   }}

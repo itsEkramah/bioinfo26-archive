@@ -41,7 +41,7 @@ function StudentCard({ student, tapeStyle, badgeStyle }: { student: Student; tap
               alt={student.fullName}
               fill
               sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 250px"
-              className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
+              className="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-500"
               onError={() => {
                 setImgSrc('https://res.cloudinary.com/bioinfo26/image/upload/v1/placeholders/avatar.jpg')
               }}

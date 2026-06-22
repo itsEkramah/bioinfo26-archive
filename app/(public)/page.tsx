@@ -23,31 +23,31 @@ export default function HomePage() {
     {
       id: 'default-2022',
       year: 2022,
-      imageUrl: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCFWLZlsWhsKmDNB4-4RidO3kMMW6bytWByIe6qGusXPfxDB9J23v-cho2bdK4Pg9N0eABpd-gQ6dPNUfjXaXa3C_ZjNiwTUC6n0zQcPLf_9p8BhdlLP1J2rDVNG5RRI35ThUiY2yrJ9-BbgYLGaOty1rD9200VXrHMK7hhJNrxnDVxcNsBXT3XYcNrDoZZjGRU-KJgBIgeer_wazP-slWozLzpL5mFJ8MW0uXIffdsRYO__5D3qmrt62mzdM_rQ_CzSazG__P1a8A',
-      caption: 'Day One orientation - 36 strangers walked into building C.',
+      imageUrl: '/images/group-2022.jpg.jpg',
+      caption: 'Day One orientation - 36 strangers walked into the department building.',
     },
     {
       id: 'default-2023',
       year: 2023,
-      imageUrl: 'https://lh3.googleusercontent.com/aida-public/AB6AXuDetDuwyn69mbTgKegU2EByJkGESVxSWeSNk1nalFiQeg4xbNbA-mFwv48jjRLKCustxxJGVydmMRooFUv10dGzxE0ISKT1IzueBBbznLXTmBKTzuWrg4ra2W42AVeG9TFqTWKdlUce_WKRIiHYUPmmus4Ux_dkpZVvSgHDsYw6Nb4loQ9GlTHY3XjYUxudLE8D-taWTe5gj1Db5Wt1FcHx2LiPXChzffYvEYl4Ik0E_7zP-ZZhbsWmCj4dR4sm3ZniY8A1vP01xes',
+      imageUrl: '/images/group-2023.jpg.jpg',
       caption: 'Pizza & Proteomics - Friday night coding sprints.',
     },
     {
       id: 'default-2024',
       year: 2024,
-      imageUrl: 'https://lh3.googleusercontent.com/aida-public/AB6AXuC1bAExcjnJkJfnJ8HGwxbODYdxoGkdO9hN6lR8bQH8YBVkQ1QfzgOVfSpX8Nm1qWzMgvkpF24TVir4Yf_fNoQ8pIL2O85qk_cMPUSlTLdjHGIADlCZSGN1GzhLoIMTOri0avVq0JdsmlelfkHCZqjCoIhVYoQSwqL5i18dWQuBwGPw-kIFXYcDA3dCBbfkfUMM9ptQl-YWUgIKAb-Um7CCr-hFFgvBoKwp4t3Zk5-JgafRIcgjnnCvV98Oc5w-xTcmMoBCiZ57kU4',
+      imageUrl: '/images/group-2025.jpg.JPG',
       caption: 'Exploring northern valleys during department trip.',
     },
     {
       id: 'default-2025',
       year: 2025,
-      imageUrl: 'https://lh3.googleusercontent.com/aida-public/AB6AXuAA7GYDobOLLMAH50qdMzvl4OqAUnRg6YHec-WNvcFEDGqJpXbhWFd-dp5Es5L_ZDNUMbme7kRrVqb2-P70IVyYPZpb_-YoiiRiVTzTjlgIywNomcHr0cX0v_LTXUJw_5e4-Wk1pKj1I1qFlMwQ3IjeUKSihz2qorzYzSbSJsWJbpi3IA2AEMi_sdTDF8UqfuFsYYwpQ7_NOQEbRLLoGYnp1TaenpCCopyjgD_XxWX9WuGDZi7F5e6dE90I30SXLL5D04lZZpvkhpQ',
+      imageUrl: '/images/group-2026.jpg.jpg',
       caption: 'Final Year project kickoff - research begins.',
     },
     {
       id: 'default-2026',
       year: 2026,
-      imageUrl: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCcqPjAbKeHdhbKHHRK2Xvmvz4mKVpDI8pt32Hi6qn8DaXwTkfl1StQy8JYFND0-MrHd3TL04EcafBJjukbImnXNESBmLGl7hrqRNWTK3LqM9SzwbHHHU9nsAiUIGdDxgOcahyG0CzcvvOXx1CAJFUiW1lVsIz98nDoKpTsAKLEajrBbV-HL3HA0EORyIP7LrwdLA1YXb587r6t50o49MILSg0lKESaLH9AbJ1FSCMz145dQr1Z4Hw-GO0FDJ_SJA-30b6NW7_DMNo',
+      imageUrl: '/images/group-2026.jpg.jpg',
       caption: 'Graduation convocation rehearsals - we made it out alive!',
     },
   ]
