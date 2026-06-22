@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #FAF1E1;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Subtle Paper Grain Texture Overlay */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.04;
+  background-image: url("https://www.transparenttextures.com/patterns/felt.png");
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.neo-shadow {
+  box-shadow: 4px 4px 0px #1A1712;
+}
+
+.neo-shadow-lg {
+  box-shadow: 8px 8px 0px #1A1712;
+}
+
+.neo-shadow-hover:hover {
+  box-shadow: 8px 8px 0px #1A1712;
+  transform: translate(-2px, -2px);
+}
+
+.neo-shadow-active:active {
+  box-shadow: 0px 0px 0px #1A1712;
+  transform: translate(4px, 4px);
+}
+
+.washi-tape {
+  background: rgba(220, 255, 92, 0.85);
+  backdrop-filter: blur(2px);
+}
+
+@keyframes rotate-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.animate-rotate-slow {
+  animation: rotate-slow 20s linear infinite;
+}
+
+.dna-bg {
+  opacity: 0.05;
+  position: absolute;
+  z-index: -1;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+}
+::-webkit-scrollbar-track {
+  background: #fff8f0;
+}
+::-webkit-scrollbar-thumb {
+  background: #1A1712;
+  border: 3px solid #fff8f0;
+}
+
+/* Masonry Grid */
+.masonry-grid {
+  column-count: 1;
+  column-gap: 16px;
+}
+
+@media (min-width: 640px) {
+  .masonry-grid {
+    column-count: 2;
+  }
+}
+
+@media (min-width: 1024px) {
+  .masonry-grid {
+    column-count: 3;
+  }
+}
+
+@media (min-width: 1280px) {
+  .masonry-grid {
+    column-count: 4;
+  }
+}
+
+.masonry-item {
+  break-inside: avoid;
+  margin-bottom: 16px;
+}

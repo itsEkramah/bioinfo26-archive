@@ -1,0 +1,9 @@
+{
+  "buildCommand": "npx prisma generate && next build",
+  "crons": [
+    {
+      "path": "/api/cron/check-capsules",
+      "schedule": "0 0 1 6 *"
+    }
+  ]
+}
